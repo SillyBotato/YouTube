@@ -1,0 +1,254 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 16px;
+    position: fixed;
+    top: 0;
+    left:0;
+    right:0;
+    height:56px;
+    background-color: rgba(255, 255, 255, 0.987);
+    z-index:2000;
+}
+
+                                    /*LEFT*/
+
+.left{
+    display: flex;
+    align-items: center;
+    flex-shrink: 0; 
+    width: 170px; 
+    max-height: 40px; 
+}
+
+.left svg{
+    position: relative;
+}
+
+.hamburger-menu{
+    height: 24px;
+    padding: 8px 8px;
+}
+
+.youtube-logo{
+    height:20px;
+    padding:16px;
+}
+
+.youtube-logo-container{
+    position:relative;
+    display: flex;
+}
+.youtube-logo-container:hover{
+    cursor: pointer;
+}
+
+.country-code{
+    font-size: 62.5%;
+    font-family: Roboto, Arial, sans-serif;
+    color: #707070;
+    position: absolute;
+    top: 10px;
+    left: 113px;
+}
+.menu-button{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    padding:0;
+    border-radius: 50%;
+    border:none;
+    background-color: white;
+    transition: background-color 0.2s ease;
+}
+.menu-button:hover{
+    background-color: rgb(204,204,204);
+    cursor: pointer;
+}
+
+
+                                /*MIDDLE*/
+
+.middle{
+    flex: 1;                
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    align-items: center;
+
+    margin-right: 0px;
+    margin-left: 70px;
+    min-width: 0;            
+}
+
+.search-container{
+    display: flex;
+    align-items: center;
+    flex:1;
+
+    width: 100%;
+    max-width: 732px;
+    justify-content: center;
+    
+}
+
+.search-bar{
+    flex:1;
+    min-width:0;
+    max-width: 516px;
+
+    border:1px solid rgb(198,198,198); /*width style color*/
+
+    font-family:Roboto, Arial, sans-serif;
+    font-size:16px;
+
+    padding-left:16px;
+    margin-left: 0;
+    height:36px;
+
+    border-top-left-radius:40px;
+    border-bottom-left-radius:40px;
+}
+
+.search-bar:focus{
+    border-color:#1C62B9;
+    outline:none;
+}
+
+
+.search-button{
+    display:flex;
+    position:relative;
+    align-items:center;
+    justify-content:center;
+    width:64px;
+    height:40px;
+    flex-shrink:0;
+
+    border:1px solid rgb(240,240,240);
+    border-left:none;
+
+    border-radius:0 40px 40px 0;
+    transition: background-color 0.15s ease;
+    
+}
+
+.search-button:hover{
+    cursor:pointer;
+    background-color:rgba(198,198,198,0.4);
+}
+
+.search-button svg{
+    width:24px;
+    height:24px;
+}
+
+.voice-search-button{
+    width:40px;
+    height:40px;
+    background-color:rgb(240,240,240);
+
+    flex-shrink:0;
+
+    border:none;
+    border-radius:50%;
+
+    margin-left:16px;
+
+    display:flex;
+    position: relative;
+    align-items:center;
+    justify-content:center;
+
+    transition: background-color 0.15s ease;
+}
+
+.voice-search-button svg{
+    width:24px;
+    height:24px;
+}
+
+.voice-search-button:hover{
+    cursor:pointer;
+    background-color:rgba(198,198,198,0.4);
+}
+
+.search-button .tooltip, .voice-search-button .tooltip {
+    position: absolute;
+    top: 120%;              /* place below button */
+    left: 50%;
+    transform: translateX(-50%);  /* center horizontally */
+
+    background-color: rgba(119, 119, 119, 0.8);
+    color: white;
+    padding: 4px 6px;
+    white-space: nowrap;
+
+    font-size: small;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.search-button:hover .tooltip, .voice-search-button:hover .tooltip{
+    opacity: 1;
+}
+
+.search-button, .voice-search-button{
+    display: flex;
+    justify-content: center;
+}
+
+
+                                /*RIGHT*/
+
+.right{
+    display:flex;
+    align-items:center;
+    justify-content: flex-end;
+    gap:16px;
+    width: 225px;
+    flex-shrink:0;
+}
+
+.create{
+    width:97px;
+    height:40px;
+
+    border:none;
+    border-radius:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+}
+
+.create-container, .channel-container{
+    display:flex;
+    align-items:center;
+}
+
+.createimg{
+    width:24px;
+    height:24px;
+}
+
+.create_text{
+    font-family:Roboto, Arial, sans-serif;
+    font-size:14px;
+    font-weight:550;
+}
+
+
+.channel{
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    padding:6px;
+}
+
+.create:hover, .channel:hover{
+    cursor:pointer;
+    background-color:rgba(198,198,198,0.4);
+}
