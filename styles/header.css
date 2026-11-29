@@ -193,7 +193,7 @@
 
 .voice-search-button .tooltip {
     position: absolute;
-    top: 60%;              
+    top: 60%;              /* place below button */
     left: 100%;
     border-radius: 5px;
 
